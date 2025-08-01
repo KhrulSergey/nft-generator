@@ -1,0 +1,6 @@
+CREATE ROLE docker WITH LOGIN PASSWORD 'docker';
+CREATE DATABASE nft_generator;
+CREATE DATABASE crypto_assist;
+
+GRANT ALL PRIVILEGES ON DATABASE nft_generator TO docker;
+GRANT ALL PRIVILEGES ON DATABASE crypto_assist TO docker;

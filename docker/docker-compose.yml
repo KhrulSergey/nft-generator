@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  postgres_db:
+    container_name: "postgres_db"
+    command: postgres -c fsync=off -c synchronous_commit=off
+    build:
+      context: ../
+      dockerfile: docker/db.Dockerfile
+    env_file:
+      - app-variables.env
+    restart: always
+    ports:
+      - "5432:5432"
+    networks:
+      - stuff-net
+volumes:
+  postgres_db: { }
+
+networks:
+  stuff-net:
+    driver: bridge

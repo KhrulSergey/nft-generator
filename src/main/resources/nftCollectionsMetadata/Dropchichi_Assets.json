@@ -1,0 +1,808 @@
+[
+  {
+    "fileName": "default",
+    "name": "Main back",
+    "category": "Background",
+    "color": "white",
+    "isDefault": true,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "earth",
+    "name": "Earth",
+    "category": "Background",
+    "color": "green",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "glade",
+    "name": "Forest glade",
+    "category": "Background",
+    "color": "green",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "gradient",
+    "name": "Gradient",
+    "category": "Background",
+    "color": "rainbow",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "green",
+    "name": "Green",
+    "category": "Background",
+    "color": "green",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "moon",
+    "name": "Moon",
+    "category": "Background",
+    "color": "white",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "mountain",
+    "name": "Mountains",
+    "category": "Background",
+    "color": "blue",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "podium-fuchsia",
+    "name": "Fuchsia podium",
+    "category": "Background",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "sand-beach",
+    "name": "Sand beach",
+    "category": "Background",
+    "color": "ginger",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "default",
+    "name": "Main shadow",
+    "category": "Shadow",
+    "isDefault": true,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "none",
+    "name": "No weapon",
+    "category": "Weapon",
+    "color": "none",
+    "isDefault": true,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "axes-ginger",
+    "name": "Ginger axes",
+    "category": "Weapon",
+    "color": "ginger",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "axes-rainbow",
+    "name": "Rainbow axes",
+    "category": "Weapon",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "blaster-white",
+    "name": "White rainbow-blaster guns",
+    "category": "Weapon",
+    "color": "white",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "spears-default",
+    "name": "Silver spears",
+    "category": "Weapon",
+    "color": "silver",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "spears-violet",
+    "name": "Violet spears",
+    "category": "Weapon",
+    "color": "ginger",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "torch-default",
+    "name": "Main torch",
+    "category": "Weapon",
+    "color": "flame",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "torch-rainbow",
+    "name": "Rainbow torch",
+    "category": "Weapon",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "alien-omicronian",
+    "name": "Alien omicronian legs",
+    "category": "Legs",
+    "skinType": "Alien omicronian",
+    "skinColor": "green",
+    "color": "green",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "chichi",
+    "name": "Dropchichi legs",
+    "category": "Legs",
+    "skinType": "Dropchichi",
+    "skinColor": "dropchichi",
+    "color": "brown",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "legs-stars-black",
+    "name": "Black star",
+    "category": "Legs",
+    "color": "black",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "legs-stars-brown",
+    "name": "Brown star",
+    "category": "Legs",
+    "color": "brown",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "legs-stars-green",
+    "name": "Green star",
+    "category": "Legs",
+    "color": "green",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "legs-stars-red",
+    "name": "Red star",
+    "category": "Legs",
+    "color": "red",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "man-fuchsia",
+    "name": "Fuchsia",
+    "category": "Legs",
+    "skinType": "Man",
+    "color": "fuchsia",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "man-ginger",
+    "name": "Ginger",
+    "category": "Legs",
+    "skinType": "Man",
+    "skinColor": "ginger",
+    "color": "ginger",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "man-violet",
+    "name": "Violet",
+    "category": "Legs",
+    "skinType": "Man",
+    "color": "violet",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "shorts-blue",
+    "name": "Blue shorts",
+    "category": "Legs",
+    "color": "blue",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "shorts-white",
+    "name": "White shorts",
+    "category": "Legs",
+    "color": "blue",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "sneakers-white",
+    "name": "White sneakers",
+    "category": "Legs",
+    "skinType": "Man",
+    "skinColor": "ginger",
+    "color": "ginger",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "alien-omicronian",
+    "name": "Alien omicronian body",
+    "category": "Body",
+    "skinType": "Alien omicronian",
+    "skinColor": "green",
+    "color": "green",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "chichi",
+    "name": "Dropchichi body",
+    "category": "Body",
+    "skinType": "Dropchichi",
+    "skinColor": "dropchichi",
+    "color": "brown",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "man-ginger",
+    "name": "Man",
+    "category": "Body",
+    "skinType": "Man",
+    "skinColor": "ginger",
+    "color": "black",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "none",
+    "name": "No shirt",
+    "category": "Shirt",
+    "color": "none",
+    "isDefault": true,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "brigandine",
+    "name": "Brigandine",
+    "category": "Shirt",
+    "color": "grey",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "fashion-black",
+    "name": "Fashion black shirt",
+    "category": "Shirt",
+    "color": "black",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "fashion-fuchsia",
+    "name": "Fashion fuchsia shirt",
+    "category": "Shirt",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "fashion-ginger",
+    "name": "Fashion ginger shirt",
+    "category": "Shirt",
+    "color": "ginger",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "fashion-white",
+    "name": "Fashion white shirt",
+    "category": "Shirt",
+    "color": "white",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "fur-coat-black",
+    "name": "Black fur coat",
+    "category": "Shirt",
+    "color": "black",
+    "skinType": "Snowman",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "hoodie-black",
+    "name": "Black hoodie",
+    "category": "Shirt",
+    "color": "black",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "hoodie-white",
+    "name": "White hoodie",
+    "category": "Shirt",
+    "color": "white",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "neanderthal-ginger",
+    "name": "Ginger neanderthal shirt",
+    "category": "Shirt",
+    "skinType": "Neanderthal",
+    "color": "ginger",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "neanderthal-rainbow",
+    "name": "Rainbow neanderthal shirt",
+    "category": "Shirt",
+    "skinType": "Neanderthal",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "neanderthal-violet",
+    "name": "Violet neanderthal shirt",
+    "category": "Shirt",
+    "skinType": "Neanderthal",
+    "color": "violet",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "office-white",
+    "name": "Office shirt",
+    "category": "Shirt",
+    "color": "white",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "viking-black",
+    "name": "Black viking shirt",
+    "category": "Shirt",
+    "skinType": "Viking",
+    "color": "black",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "viking-fuchsia",
+    "name": "Fuchsia viking shirt",
+    "category": "Shirt",
+    "skinType": "Viking",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "viking-ginger",
+    "name": "Ginger viking shirt",
+    "category": "Shirt",
+    "skinType": "Viking",
+    "color": "ginger",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "viking-rainbow",
+    "name": "Rainbow viking shirt",
+    "category": "Shirt",
+    "skinType": "Viking",
+    "color": "rainbow",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "none",
+    "name": "No body deco",
+    "category": "Body deco",
+    "color": "none",
+    "isDefault": true,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "chain-diamond",
+    "name": "Chain with diamond",
+    "category": "Body deco",
+    "color": "ginger",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "chain-dropchichi",
+    "name": "Dropchichi chain",
+    "category": "Body deco",
+    "color": "ginger",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "chain-skull",
+    "name": "Chain with skull",
+    "category": "Body deco",
+    "color": "ginger",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "chain-solana",
+    "name": "Solana chain",
+    "category": "Body deco",
+    "color": "solana",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "coat-fuchsia",
+    "name": "Fuchsia coat belt",
+    "category": "Body deco",
+    "color": "fuchsia",
+    "skinType": "Snowman",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "coat-rainbow",
+    "name": "Rainbow coat belt",
+    "category": "Body deco",
+    "color": "rainbow",
+    "skinType": "Snowman",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "hero-fuchsia",
+    "name": "Fuchsia belt",
+    "category": "Body deco",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "hero-rainbow",
+    "name": "Rainbow belt",
+    "category": "Body deco",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "hero-violet",
+    "name": "Violet belt",
+    "category": "Body deco",
+    "color": "violet",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "star-green",
+    "name": "Green star belt",
+    "category": "Body deco",
+    "color": "green",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "star-rainbow",
+    "name": "Rainbow star belt",
+    "category": "Body deco",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+
+  {
+    "fileName": "alien-omicronian",
+    "name": "Alien omicronian head",
+    "category": "Head",
+    "skinType": "Alien omicronian",
+    "skinColor": "green",
+    "color": "green",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "chichi",
+    "name": "Dropchichi head",
+    "category": "Head",
+    "skinType": "Dropchichi",
+    "skinColor": "dropchichi",
+    "color": "brown",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "neanderthal-default",
+    "name": "Neanderthal",
+    "category": "Head",
+    "skinType": "Neanderthal",
+    "skinColor": "ginger",
+    "color": "brown",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "neanderthal-fuchsia",
+    "name": "Neanderthal fuchsia",
+    "category": "Head",
+    "skinType": "Neanderthal",
+    "skinColor": "ginger",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "neanderthal-ginger",
+    "name": "Neanderthal ginger",
+    "category": "Head",
+    "skinType": "Neanderthal",
+    "skinColor": "ginger",
+    "color": "ginger",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "snowman",
+    "name": "Snowman winter",
+    "category": "Head",
+    "skinType": "Snowman",
+    "color": "white",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "viking-black",
+    "name": "Viking black",
+    "category": "Head",
+    "skinType": "Viking",
+    "skinColor": "ginger",
+    "color": "black",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "viking-fuchsia",
+    "name": "Viking fuchsia",
+    "category": "Head",
+    "skinType": "Viking",
+    "skinColor": "ginger",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "viking-ginger",
+    "name": "Viking",
+    "category": "Head",
+    "skinType": "Viking",
+    "skinColor": "ginger",
+    "color": "ginger",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "default",
+    "name": "Main eyes",
+    "category": "Eyes",
+    "isDefault": true,
+    "color": "black",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "alien",
+    "name": "Alien eyes",
+    "category": "Eyes",
+    "skinType": "Alien omicronian",
+    "color": "black",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "chichi",
+    "name": "Dropchichi eyes",
+    "category": "Eyes",
+    "skinType": "Dropchichi",
+    "color": "ginger",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "snowman",
+    "name": "Snowman eyes",
+    "category": "Eyes",
+    "skinType": "Snowman",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "solana-coins",
+    "name": "Solana",
+    "category": "Eyes",
+    "color": "solana",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "stars-rainbow",
+    "name": "Rainbow star",
+    "category": "Eyes",
+    "color": "rainbow",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "sunglasses",
+    "name": "Sunglasses",
+    "category": "Eyes",
+    "color": "black",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "tomato",
+    "name": "Tomato",
+    "category": "Eyes",
+    "color": "red",
+    "uniqueness": "rare"
+  },
+
+  {
+    "fileName": "default",
+    "name": "Main mouth",
+    "category": "Mouth",
+    "skinType": "Man",
+    "color": "black",
+    "isDefault": false,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "alien",
+    "name": "Alien mouth",
+    "category": "Mouth",
+    "skinType": "Alien amphibiosan",
+    "color": "fuchsia",
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "chichi",
+    "name": "Dropchichi mouth",
+    "category": "Mouth",
+    "skinType": "Dropchichi",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "chillout",
+    "name": "Chillout",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "dream",
+    "name": "Dreamy",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "mustaches",
+    "name": "Mustaches",
+    "category": "Mouth",
+    "color": "black",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "sad",
+    "name": "Sad",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "scary",
+    "name": "Scary",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "smile",
+    "name": "Smiling",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "snowman",
+    "name": "Snowman mouth",
+    "category": "Mouth",
+    "skinType": "Snowman",
+    "skinColor": "snowman",
+    "color": "white",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "super-tense",
+    "name": "Super tensing",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "tongue",
+    "name": "Mouth with",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "yell",
+    "name": "Yelling",
+    "category": "Mouth",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "none",
+    "name": "No Head deco",
+    "category": "Head deco",
+    "isDefault": true,
+    "uniqueness": "common"
+  },
+  {
+    "fileName": "bucket-silver",
+    "name": "Silver bucket",
+    "category": "Head deco",
+    "skinType": "Snowman",
+    "color": "silver",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "bucket-solana",
+    "name": "Solana bucket",
+    "category": "Head deco",
+    "skinType": "Snowman",
+    "color": "solana",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "cap-ginger",
+    "name": "Ginger cap",
+    "category": "Head deco",
+    "skinType": "Dropchichi",
+    "color": "ginger",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "cap-rainbow",
+    "name": "Rainbow cap",
+    "category": "Head deco",
+    "skinType": "Dropchichi",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "cap-violet",
+    "name": "Violet cap",
+    "category": "Head deco",
+    "skinType": "Dropchichi",
+    "color": "rainbow",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "cap-white",
+    "name": "White cap",
+    "category": "Head deco",
+    "skinType": "Dropchichi",
+    "color": "white",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "hair-bone-brown",
+    "name": "Brown hair-bone",
+    "category": "Head deco",
+    "skinType": "Neanderthal",
+    "color": "brown",
+    "uniqueness": "uncommon"
+  },
+  {
+    "fileName": "hair-bone-fuchsia",
+    "name": "Fuchsia hair-bone",
+    "category": "Head deco",
+    "skinType": "Neanderthal",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "hair-bone-rainbow",
+    "name": "Rainbow hair-bone",
+    "category": "Head deco",
+    "skinType": "Neanderthal",
+    "color": "rainbow",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "straw-hat",
+    "name": "Straw hat",
+    "category": "Head deco",
+    "skinType": "Neanderthal",
+    "color": "ginger",
+    "uniqueness": "relict"
+  },
+  {
+    "fileName": "viking-fuchsia",
+    "name": "Viking fuchsia helmet",
+    "category": "Head deco",
+    "skinType": "Viking",
+    "color": "fuchsia",
+    "uniqueness": "rare"
+  },
+  {
+    "fileName": "viking-violet",
+    "name": "Viking violet helmet",
+    "category": "Head deco",
+    "skinType": "Viking",
+    "color": "violet",
+    "uniqueness": "uncommon"
+  }
+]

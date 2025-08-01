@@ -1,0 +1,50 @@
+server:
+  port: 4410
+  error:
+    whitelabel:
+      enabled: true
+    include-stacktrace: never
+
+spring:
+  application:
+    name: NFT Media Generator - the system for generates nft media objects based upon templates.
+  # ==== JPA / HIBERNATE ====
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        hbm2dll:
+          create_namespaces: true
+    generate-ddl: true
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/nft_generator
+    password: postgres
+    username: postgres
+
+#Config for Application
+debug: false
+debug-rest: true
+stacktrace-rest: true
+
+#LOGGING CONFIG
+logging:
+  level:
+    root: INFO
+    org:
+      apache:
+        http:
+          wire: INFO
+      springframework: WARN #for detailed debug set DEBUG
+      hibernate:
+        SQL: INFO
+        type:
+          descriptor:
+            sql:
+              BasicBinder: INFO
+    de:
+      stuff: DEBUG
+  file:
+    name: ./logs/NFT_Generator.log

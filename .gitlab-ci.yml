@@ -1,0 +1,30 @@
+image: node:10.12
+
+variables:
+  AWS_DEFAULT_REGION: us-east-1
+
+stages:
+  - build   # build and test
+  - package # upload source code to S3
+  - deploy  # stage for deploying to production
+
+buildApp:
+  stage: build
+  image: gradle:7-jdk11-alpine
+  script:
+    - gradle assemble
+  # artifacts describe the result of the stage
+  # that can be used in consecutive stages
+  artifacts:
+    paths:
+      - build/libs/*.jar
+
+packageApp:
+  stage: package
+  image: tarekbecker/awscli
+  # use the artifacts of the 'buildApp' job
+  dependencies:
+    - buildApp
+  script:
+    # package uploads the source code to S3
+    - aws --region $AWS_DEFAULT_REGION s3 cp --recursive ./build/libs/ s3://dropchichi-backend/build/

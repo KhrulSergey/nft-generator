@@ -1,0 +1,129 @@
+{
+  "name": "Dropchichi",
+  "familyName": "Dropchichi Universe",
+  "description": null,
+  "collectionType": "image",
+  "holderInfo": {
+    "sellerRoyaltyInPercentage": 2.1,
+    "officialNftURL": "https://dropchichi.io/nft?guid=",
+    "creators": [
+      {
+        "name": "founder",
+        "address": "Fq9BtfBXozXvmPBLrTiZFw4P1p9YHWtU9BGHH7BCWvGJ",
+        "share": 100
+      }
+    ]
+  },
+  "collectionPropDto": {
+    "assetsPath": "./assets/DropchichiAssets",
+    "assetExtension": "png",
+    "collectionSizeLimit": 600,
+    "useAllAssetsWithGenerating": true,
+    "outputResourceBaseName": "Dropchichi",
+    "outputResourceDimension": {
+      "width": 800,
+      "height": 800
+    },
+    "outputResourceExtension": "png",
+    "outputResourcePath": "H:\\My Drive\\Dropchichi\\generated"
+  },
+  "nftSkinTypeList": [
+    {
+      "name": "Man"
+    },
+    {
+      "name": "Viking"
+    },
+    {
+      "name": "Dropchichi"
+    },
+    {
+      "name": "Neanderthal"
+    },
+    {
+      "name": "Alien omicronian"
+    },
+    {
+      "name": "Snowman"
+    }
+  ],
+  "uniquenessCategoryList": [
+    {
+      "name": "common",
+      "value": 100
+    },
+    {
+      "name": "uncommon",
+      "value": 80
+    },
+    {
+      "name": "rare",
+      "value": 30
+    },
+    {
+      "name": "relict",
+      "value": 10
+    }
+  ],
+  "assetCategoryList": [
+    {
+      "name": "Background",
+      "layerPriority": 2,
+      "folderPath": "1_background",
+      "isValuable": false
+    },
+    {
+      "name": "Shadow",
+      "layerPriority": 2,
+      "folderPath": "2_shadow",
+      "isValuable": false
+    },
+    {
+      "name": "Weapon",
+      "layerPriority": 3,
+      "folderPath": "3_weapon"
+    },
+    {
+      "name": "Legs",
+      "layerPriority": 4,
+      "folderPath": "4_legs"
+    },
+    {
+      "name": "Body",
+      "layerPriority": 5,
+      "folderPath": "5_body",
+      "weightOnSkin": 80
+    },
+    {
+      "name": "Shirt",
+      "layerPriority": 6,
+      "folderPath": "6_shirt"
+    },
+    {
+      "name": "Head",
+      "layerPriority": 8,
+      "folderPath": "8_head",
+      "weightOnSkin": 20
+    },
+    {
+      "name": "Body deco",
+      "layerPriority": 7,
+      "folderPath": "7_body_deco"
+    },
+    {
+      "name": "Eyes",
+      "layerPriority": 9,
+      "folderPath": "9_eyes"
+    },
+    {
+      "name": "Mouth",
+      "layerPriority": 10,
+      "folderPath": "10_mouth"
+    },
+    {
+      "name": "Head deco",
+      "layerPriority": 11,
+      "folderPath": "11_head_deco"
+    }
+  ]
+}
